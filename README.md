@@ -1,14 +1,15 @@
-[![Build Status](https://travis-ci.org/Axway/ats-framework.svg?branch=master)](https://travis-ci.org/Axway/ats-framework)
 [![GitHub version](https://badge.fury.io/gh/Axway%2Fats-framework.svg)](https://badge.fury.io/gh/Axway%2Fats-framework)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 **Note. This is fork from the former Axway ATS-Framework Github project**
+**This project is not related anymore to that company. This project is provided AS IS without any guarantee. Use on your own risk.**
+Any Axway name referenced further is obsolete and solely for historical purposes.
 
 **Branch using latest features with Log4J 1.2.x**
 
 **Version pending: 4.5.3 (currently in SNAPSHOT). Note that 4.0.8 and 4.0.9 are released versions using log4j 2.x.**
 
-**The Axway Automated Testing System** (ATS) is a Java open source testing framework. It was initially developed for the testing needs of many of the Axway products.
+**The Automated Testing System** (ATS) is a Java open source testing framework. It was initially developed for the testing needs of many of the Axway products.
 
 ATS **key features** include:
 <ul>
@@ -26,7 +27,7 @@ ATS **key features** include:
 
 ---
 
-**Documentation** is available at https://axway.github.io/ats-framework/ATS-Documentation.html
+**Documentation** is available at https://svilen-d.github.io/ats-framework/ATS-Documentation.html
 
 **Note** that this is tool for testing purposes and is not targeted for production use.
 
@@ -38,8 +39,8 @@ ATS **key features** include:
 
 ---
 
-ATS framework **artifacts** are available at https://oss.sonatype.org/content/groups/public/com/axway/ats/framework/  
-**Release notes** are published here https://axway.github.io/ats-framework/Release-Notes.html
+Former ATS framework **artifacts** are available at https://oss.sonatype.org/content/groups/public/com/axway/ats/framework/  
+**Release notes** are published here https://svilen-d.github.io/ats-framework/Release-Notes.html
 
 ---
 
@@ -51,5 +52,3 @@ Other **related projects**:
 </ul>
 
 ---
-
-**Contact** ATS team at: _ats.team_  _@axway.com_
